@@ -1,0 +1,15 @@
+# Runtime dependencies of the Twin and its console (installed by the Dockerfile).
+# Test tools are in requirements-dev.txt.
+confluent-kafka>=2.16.0,<3
+mcp>=2.3.0,<3
+pydantic>=2.14.0,<3
+# Intel Macs stay below 50, which ships no prebuilt wheel for them.
+cryptography>=46.0.0,<50; sys_platform == "darwin" and platform_machine == "x86_64"
+cryptography>=46.0.0,<51; sys_platform != "darwin" or platform_machine != "x86_64"
+uvicorn>=0.30.0,<1
+starlette>=0.37.0,<2
+requests>=2.31.0,<3
+streamlit>=1.35.0,<2
+pandas>=2.0.0,<4
+pydeck>=0.8.0,<0.10
+altair>=5.0.0,<7

@@ -1,0 +1,26 @@
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.venv/
+**/venv/
+
+# Never let secrets or local databases into an image
+**/.env
+**/.env.*
+**/secrets/
+**/*.key
+**/*.pem
+**/*.crt
+**/*.token
+**/*.password
+**/*password*.txt
+**/*_tokens*.txt
+**/*keys*.json
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.log
+
+tests/
+docs/
+logs/

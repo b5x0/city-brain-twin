@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /twin
+    schedule: { interval: monthly }
+    groups: { python: { patterns: ["*"] } }
+  - package-ecosystem: docker
+    directory: /twin
+    schedule: { interval: monthly }
+  - package-ecosystem: docker-compose
+    directories: ["/", "/twin", "/infra/kafka"]
+    schedule: { interval: monthly }
+    groups: { compose: { patterns: ["*"] } }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    groups: { actions: { patterns: ["*"] } }
