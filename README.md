@@ -85,4 +85,6 @@ demo/          the demo scripts
 
 Built by **Mohamed Attia**. The later hardening and polish was done with AI assistance (Claude Code). Map in the console: © OpenStreetMap contributors, © CARTO.
 
-There is no open source licence yet: you are welcome to read and run it, but ask before reusing the code.
+## License
+
+[MIT](LICENSE)
