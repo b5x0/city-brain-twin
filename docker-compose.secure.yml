@@ -15,7 +15,7 @@ x-after-acls: &after-acls
 services:
   kafka-secrets:
     <<: *hardened
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     user: "0:0"
     cap_add: [CHOWN, DAC_OVERRIDE, FOWNER]
     network_mode: none
@@ -57,7 +57,7 @@ services:
 
   kafka-init:
     <<: *hardened
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     entrypoint: ["/bin/sh", "/scripts/init-topics.sh"]
     restart: "no"
     depends_on:
